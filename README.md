@@ -27,6 +27,7 @@ I've organized the repository by courses:
 ### Standard Directory Structure
 
 Each course typically contains:
+
 - **Assignments**: Problem statements and my submission folders
 - **Datasets**: Data files used in exercises and assignments
 - **Demos**: Example implementations and demonstrations
@@ -36,6 +37,7 @@ Each course typically contains:
 ### Assignment Structure
 
 My assignment submissions typically include:
+
 - Main notebook (`.ipynb`)
 - Documentation in the `docs/` directory
 - Source code in the `source_code/` directory
@@ -67,10 +69,14 @@ I've also configured Git LFS to track these file types that might exceed GitHub'
 ## Course Highlights
 
 ### Course Mandatory.8: GenAI
+
 - **Assignment 1**: Virtual Project Management Consultant
 - **Assignment 2**: ChatGPT-Based Interactive Storytelling
 
+The [interactive-story submission](<Course Mandatory.8/Assignment 2/Submission/README.md>) is retained in its original form, with four endings and some planned branches absent.
+
 ### Course Mandatory.9: Capstone
+
 - Historical Structures Classification project
 
 ## Setup Instructions
